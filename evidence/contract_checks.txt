@@ -1,0 +1,25 @@
+# Local regression check
+
+Reviewed package. Configuration used MODEL_BACKEND=rules, EMBED_BACKEND=lsa, ASR_BACKEND=commands and TTS_BACKEND=portable.
+
+test_boundary_and_pieces (__main__.Contracts.test_boundary_and_pieces) ... ok
+test_changed_record (__main__.Contracts.test_changed_record) ... ok
+test_silent_audio (__main__.Contracts.test_silent_audio) ... ok
+test_variants_and_urls (__main__.Contracts.test_variants_and_urls) ... ok
+test_web_cache_ttl_and_rate (__main__.Contracts.test_web_cache_ttl_and_rate) ... ok
+test_failed_private_search_is_not_no_match (__main__.RequestChecks.test_failed_private_search_is_not_no_match) ... ok
+test_grounding_check_catches_changes (__main__.RequestChecks.test_grounding_check_catches_changes) ... ok
+test_overlong_request_is_a_clean_error (__main__.RequestChecks.test_overlong_request_is_a_clean_error) ... ok
+test_sales_data_and_spoken_limits (__main__.RequestChecks.test_sales_data_and_spoken_limits) ... ok
+test_spoken_stock_and_its_source (__main__.RequestChecks.test_spoken_stock_and_its_source) ... ok
+test_child_age (__main__.RouterChecks.test_child_age) ... ok
+test_exclusions (__main__.RouterChecks.test_exclusions) ... ok
+test_named_comparison (__main__.RouterChecks.test_named_comparison) ... ok
+test_numbers_that_are_not_prices (__main__.RouterChecks.test_numbers_that_are_not_prices) ... ok
+test_out_of_scope (__main__.RouterChecks.test_out_of_scope) ... ok
+test_plan_validation (__main__.RouterChecks.test_plan_validation) ... ok
+test_price_phrasings (__main__.RouterChecks.test_price_phrasings) ... ok
+test_safety_and_scope (__main__.RouterChecks.test_safety_and_scope) ... ok
+
+Ran 18 tests in 8.234s
+OK

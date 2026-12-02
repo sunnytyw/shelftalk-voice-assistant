@@ -1,0 +1,261 @@
+{
+  "run_id": "203349809df2455296e45682c6695f5f",
+  "question": "What is the current price of the Aurora World Perky Penguin plush?",
+  "audio_path": "",
+  "asr": {
+    "backend": "text",
+    "text": "What is the current price of the Aurora World Perky Penguin plush?",
+    "segments": []
+  },
+  "route": {
+    "intent": "discover",
+    "reason": "",
+    "query": "aurora penguin perky plush world",
+    "budget": null,
+    "inclusive": false,
+    "brand": "Aurora World",
+    "required": [],
+    "cheapest": false,
+    "live": true,
+    "limit": 3
+  },
+  "plan": [
+    "rag.search",
+    "web.search"
+  ],
+  "model_plan": {
+    "function": "rag_search",
+    "query": "Aurora World Perky Penguin plush",
+    "validated": true
+  },
+  "private": [
+    {
+      "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+      "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+      "sku": "B00B4WJB26",
+      "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+      "brand": "Aurora World",
+      "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+      "price": 12.29,
+      "rating": null,
+      "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+      "ingredients": null,
+      "model_number": "03395",
+      "source_url": "https://www.amazon.com/dp/B00B4WJB26"
+    },
+    {
+      "id": "b2c24314887c92d7464a191f3c54de52",
+      "doc_id": "amz20-b2c24314887c92d7464a191f3c54de52",
+      "sku": "B01BKUF2WE",
+      "title": "Aurora World Miyoni Poodle Pup Plush",
+      "brand": "Aurora World",
+      "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+      "price": 14.41,
+      "rating": null,
+      "features": "Measures 9\" long | Authentic Miyoni plush animals have realistic styling, made with superior materials and impeccable attention to detail | Silky plush and soft huggable bodies",
+      "ingredients": null,
+      "model_number": "26276",
+      "source_url": "https://www.amazon.com/dp/B01BKUF2WE"
+    }
+  ],
+  "calls": [
+    {
+      "name": "rag.search",
+      "args": {
+        "query": "Aurora World Perky Penguin plush",
+        "budget": null,
+        "inclusive": false,
+        "brand": "Aurora World",
+        "required": [],
+        "cheapest": false,
+        "limit": 3
+      },
+      "response": {
+        "status": "ok",
+        "source": "Amazon Product Dataset 2020",
+        "results": [
+          {
+            "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+            "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+            "sku": "B00B4WJB26",
+            "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+            "brand": "Aurora World",
+            "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+            "price": 12.29,
+            "rating": null,
+            "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+            "ingredients": null,
+            "model_number": "03395",
+            "source_url": "https://www.amazon.com/dp/B00B4WJB26",
+            "score": 0.998
+          },
+          {
+            "id": "b2c24314887c92d7464a191f3c54de52",
+            "doc_id": "amz20-b2c24314887c92d7464a191f3c54de52",
+            "sku": "B01BKUF2WE",
+            "title": "Aurora World Miyoni Poodle Pup Plush",
+            "brand": "Aurora World",
+            "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+            "price": 14.41,
+            "rating": null,
+            "features": "Measures 9\" long | Authentic Miyoni plush animals have realistic styling, made with superior materials and impeccable attention to detail | Silky plush and soft huggable bodies",
+            "ingredients": null,
+            "model_number": "26276",
+            "source_url": "https://www.amazon.com/dp/B01BKUF2WE",
+            "score": 0.805
+          }
+        ]
+      }
+    },
+    {
+      "name": "web.search",
+      "args": {
+        "query": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush"
+      },
+      "response": {
+        "status": "ok",
+        "provider": "paired",
+        "results": [
+          {
+            "title": "Aurora Sweet & Softer 9.5\" Perky Penguin",
+            "url": "https://auroragift.com/products/3395",
+            "snippet": "The manufacturer’s product page listed model 03395 for $19.81 and marked it in stock. Search index freshness was reported as last week.",
+            "price": 19.81,
+            "currency": "USD",
+            "availability": "available",
+            "sku": "03395"
+          },
+          {
+            "title": "Aurora World 9.5\" Perky Penguin Gift Set with a book",
+            "url": "https://www.walmart.com/ip/397537625",
+            "snippet": "Penguin and book bundle. The listing showed $24.99 and out of stock.",
+            "price": 24.99,
+            "currency": "USD",
+            "availability": "unavailable",
+            "sku": null
+          }
+        ],
+        "at": "2026-11-28T02:45:44+00:00",
+        "cache_hit": false
+      }
+    }
+  ],
+  "live": {
+    "status": "ok",
+    "provider": "paired",
+    "results": [
+      {
+        "title": "Aurora Sweet & Softer 9.5\" Perky Penguin",
+        "url": "https://auroragift.com/products/3395",
+        "snippet": "The manufacturer’s product page listed model 03395 for $19.81 and marked it in stock. Search index freshness was reported as last week.",
+        "price": 19.81,
+        "currency": "USD",
+        "availability": "available",
+        "sku": "03395"
+      },
+      {
+        "title": "Aurora World 9.5\" Perky Penguin Gift Set with a book",
+        "url": "https://www.walmart.com/ip/397537625",
+        "snippet": "Penguin and book bundle. The listing showed $24.99 and out of stock.",
+        "price": 24.99,
+        "currency": "USD",
+        "availability": "unavailable",
+        "sku": null
+      }
+    ],
+    "at": "2026-11-28T02:45:44+00:00",
+    "cache_hit": false
+  },
+  "web_for": {
+    "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+    "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+    "sku": "B00B4WJB26",
+    "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+    "brand": "Aurora World",
+    "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+    "price": 12.29,
+    "rating": null,
+    "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+    "ingredients": null,
+    "model_number": "03395",
+    "source_url": "https://www.amazon.com/dp/B00B4WJB26"
+  },
+  "draft": [
+    "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+    "amz20-b2c24314887c92d7464a191f3c54de52"
+  ],
+  "rows": [
+    {
+      "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+      "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+      "sku": "B00B4WJB26",
+      "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+      "brand": "Aurora World",
+      "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+      "price": 12.29,
+      "rating": null,
+      "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+      "ingredients": null,
+      "model_number": "03395",
+      "source_url": "https://www.amazon.com/dp/B00B4WJB26",
+      "live": {
+        "title": "Aurora Sweet & Softer 9.5\" Perky Penguin",
+        "url": "https://auroragift.com/products/3395",
+        "snippet": "The manufacturer’s product page listed model 03395 for $19.81 and marked it in stock. Search index freshness was reported as last week.",
+        "price": 19.81,
+        "currency": "USD",
+        "availability": "available",
+        "sku": "03395",
+        "observed_at": "2026-11-28T02:45:44+00:00",
+        "citation": "W1"
+      }
+    }
+  ],
+  "answer": "The retailer listed Aurora World Sweet and Softer Perky Penguin 9.5\" Plush at $19.81 [W1]. The 2020 catalog price was $12.29 [amz20-a7a21a6b83ba70d2910c44d73b6b7725].",
+  "spoken": "The live listing for Aurora World Sweet and Softer Perky Penguin 9.5\" showed 19.81 US dollars. See the retailer link for details.",
+  "status": "matched",
+  "reasons": [],
+  "steps": [
+    {
+      "node": "ASR",
+      "seconds": 0.0
+    },
+    {
+      "node": "Router",
+      "seconds": 0.002
+    },
+    {
+      "node": "Planner",
+      "seconds": 11.562
+    },
+    {
+      "node": "Private",
+      "seconds": 0.022
+    },
+    {
+      "node": "Live",
+      "seconds": 24.949
+    },
+    {
+      "node": "Answerer",
+      "seconds": 0.0
+    },
+    {
+      "node": "Critic",
+      "seconds": 0.0
+    },
+    {
+      "node": "Voice",
+      "seconds": 0.21
+    }
+  ],
+  "audio_file": "evidence/live_response.wav",
+  "audio_seconds": 9.37,
+  "tts": true,
+  "model_answer": "single_or_live",
+  "completed_at": "2026-11-28T02:45:44+00:00",
+  "discovered_tools": [
+    "rag.search",
+    "web.search"
+  ]
+}

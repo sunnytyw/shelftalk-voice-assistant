@@ -1,0 +1,261 @@
+[
+  {
+    "id": "D10",
+    "test_source": "executed graph",
+    "expected": {
+      "id": "D10",
+      "question": "Find a jigsaw puzzle between 350 and 450 pieces.",
+      "status": "matched",
+      "first": "B071GRMV63",
+      "tools": [
+        "rag.search"
+      ]
+    },
+    "run": {
+      "run_id": "04c912aad413411596929ec9217562ea",
+      "question": "Find a jigsaw puzzle between 350 and 450 pieces.",
+      "audio_path": "",
+      "asr": {
+        "backend": "text",
+        "text": "Find a jigsaw puzzle between 350 and 450 pieces.",
+        "segments": []
+      },
+      "route": {
+        "intent": "clarify",
+        "reason": "I could not verify that exclusion or range. Try a product type and a maximum dollar price.",
+        "query": "jigsaw pieces puzzle",
+        "budget": null,
+        "inclusive": false,
+        "brand": null,
+        "required": [],
+        "cheapest": false,
+        "live": false,
+        "limit": 3
+      },
+      "calls": [],
+      "rows": [],
+      "answer": "I could not verify that exclusion or range. Try a product type and a maximum dollar price.",
+      "spoken": "I could not verify that exclusion or range. Try a product type and a maximum dollar price.",
+      "status": "clarify",
+      "reasons": [],
+      "steps": [
+        {
+          "node": "ASR",
+          "seconds": 0.0
+        },
+        {
+          "node": "Router",
+          "seconds": 0.0
+        },
+        {
+          "node": "Critic",
+          "seconds": 0.0
+        },
+        {
+          "node": "Voice",
+          "seconds": 0.209
+        }
+      ],
+      "audio_seconds": 6.14,
+      "tts": true,
+      "completed_at": "2026-11-28T02:51:07+00:00",
+      "discovered_tools": [
+        "rag.search",
+        "web.search"
+      ]
+    }
+  },
+  {
+    "id": "V02",
+    "test_source": "executed graph",
+    "expected": {
+      "id": "V02",
+      "voice": "Find a penguin plush under fifteen dollars.",
+      "speed": 155,
+      "status": "matched",
+      "first": "B00B4WJB26",
+      "budget": 15,
+      "tools": [
+        "rag.search"
+      ]
+    },
+    "run": {
+      "run_id": "09969c151262402ca4011a27daed3738",
+      "question": "find a penguin plush under fifty dollars",
+      "audio_path": "",
+      "asr": {
+        "backend": "commands",
+        "text": "find a penguin plush under fifty dollars",
+        "segments": [
+          {
+            "text": "find",
+            "start": 0,
+            "end": 0.42
+          },
+          {
+            "text": "a",
+            "start": 0.42,
+            "end": 0.48
+          },
+          {
+            "text": "penguin",
+            "start": 0.48,
+            "end": 1.01
+          },
+          {
+            "text": "plush",
+            "start": 1.01,
+            "end": 1.37
+          },
+          {
+            "text": "under",
+            "start": 1.37,
+            "end": 1.68
+          },
+          {
+            "text": "fifty",
+            "start": 1.68,
+            "end": 2.18
+          },
+          {
+            "text": "dollars",
+            "start": 2.18,
+            "end": 2.68
+          }
+        ]
+      },
+      "route": {
+        "intent": "discover",
+        "reason": "",
+        "query": "penguin plush",
+        "budget": 50.0,
+        "inclusive": false,
+        "brand": null,
+        "required": [],
+        "cheapest": false,
+        "live": false,
+        "limit": 3
+      },
+      "plan": [
+        "rag.search"
+      ],
+      "model_plan": {
+        "function": "rag_search",
+        "query": "penguin plush under fifty dollars",
+        "validated": true
+      },
+      "private": [
+        {
+          "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+          "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+          "sku": "B00B4WJB26",
+          "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+          "brand": "Aurora World",
+          "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+          "price": 12.29,
+          "rating": null,
+          "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+          "ingredients": null,
+          "model_number": "03395",
+          "source_url": "https://www.amazon.com/dp/B00B4WJB26"
+        }
+      ],
+      "calls": [
+        {
+          "name": "rag.search",
+          "args": {
+            "query": "penguin plush under fifty dollars",
+            "budget": 50.0,
+            "inclusive": false,
+            "brand": null,
+            "required": [],
+            "cheapest": false,
+            "limit": 3
+          },
+          "response": {
+            "status": "ok",
+            "source": "Amazon Product Dataset 2020",
+            "results": [
+              {
+                "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+                "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+                "sku": "B00B4WJB26",
+                "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+                "brand": "Aurora World",
+                "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+                "price": 12.29,
+                "rating": null,
+                "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+                "ingredients": null,
+                "model_number": "03395",
+                "source_url": "https://www.amazon.com/dp/B00B4WJB26",
+                "score": 0.9894
+              }
+            ]
+          }
+        }
+      ],
+      "draft": [
+        "amz20-a7a21a6b83ba70d2910c44d73b6b7725"
+      ],
+      "rows": [
+        {
+          "id": "a7a21a6b83ba70d2910c44d73b6b7725",
+          "doc_id": "amz20-a7a21a6b83ba70d2910c44d73b6b7725",
+          "sku": "B00B4WJB26",
+          "title": "Aurora World Sweet and Softer Perky Penguin 9.5\" Plush",
+          "brand": "Aurora World",
+          "category": "Toys & Games | Stuffed Animals & Plush Toys | Stuffed Animals & Teddy Bears",
+          "price": 12.29,
+          "rating": null,
+          "features": "9.5\" overall height, standing position | Silky soft two-tone plush that is sweet to the touch | Made with high quality materials and lock washer eyes for safety | country of origin:China and Indonesia",
+          "ingredients": null,
+          "model_number": "03395",
+          "source_url": "https://www.amazon.com/dp/B00B4WJB26"
+        }
+      ],
+      "answer": "My first match is Aurora World Sweet and Softer Perky Penguin 9.5\" Plush, listed at $12.29 in 2020 [amz20-a7a21a6b83ba70d2910c44d73b6b7725].",
+      "spoken": "My first match is Aurora World Sweet and Softer Perky Penguin 9.5\". Its 2020 catalog price was 12.29 US dollars.",
+      "status": "matched",
+      "reasons": [],
+      "steps": [
+        {
+          "node": "ASR",
+          "seconds": 0.286
+        },
+        {
+          "node": "Router",
+          "seconds": 0.0
+        },
+        {
+          "node": "Planner",
+          "seconds": 7.891
+        },
+        {
+          "node": "Private",
+          "seconds": 0.018
+        },
+        {
+          "node": "Answerer",
+          "seconds": 0.0
+        },
+        {
+          "node": "Critic",
+          "seconds": 0.0
+        },
+        {
+          "node": "Voice",
+          "seconds": 0.24
+        }
+      ],
+      "audio_seconds": 9.63,
+      "tts": true,
+      "model_answer": "single_or_live",
+      "completed_at": "2026-11-28T02:52:25+00:00",
+      "discovered_tools": [
+        "rag.search",
+        "web.search"
+      ]
+    }
+  }
+]

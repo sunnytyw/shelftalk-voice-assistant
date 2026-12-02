@@ -1,0 +1,228 @@
+{
+  "note": "Held-out paraphrase queries, written on 2026-11-29 before the retrieval changes were tuned. Relevance for the 6,546-product catalog is judged on the pooled top-3 results of every method (evaluation/relevance_labels.json). The original gold IDs are kept for reference.",
+  "queries": [
+    {
+      "id": "H01",
+      "query": "stuffed penguin",
+      "filters": {},
+      "gold": [
+        "B00B4WJB26"
+      ]
+    },
+    {
+      "id": "H02",
+      "query": "cuddly dog toy",
+      "filters": {},
+      "gold": [
+        "B01BKUF2WE"
+      ]
+    },
+    {
+      "id": "H03",
+      "query": "soft toy snake",
+      "filters": {},
+      "gold": [
+        "B00TV3NLVW"
+      ]
+    },
+    {
+      "id": "H04",
+      "query": "building blocks for kids",
+      "filters": {},
+      "gold": [
+        "B00JZO7CNA",
+        "B07WG9XJDZ",
+        "B01N5QY3A1"
+      ]
+    },
+    {
+      "id": "H05",
+      "query": "remote control car",
+      "filters": {},
+      "gold": [
+        "B003SUW37W"
+      ]
+    },
+    {
+      "id": "H06",
+      "query": "board game for adults",
+      "filters": {},
+      "gold": [
+        "B01N1L34R9",
+        "0999769863"
+      ]
+    },
+    {
+      "id": "H07",
+      "query": "superhero action figure",
+      "filters": {},
+      "gold": [
+        "B07BK72H55"
+      ]
+    },
+    {
+      "id": "H08",
+      "query": "baby rattle",
+      "filters": {},
+      "gold": [
+        "B07GXMCWT5"
+      ]
+    },
+    {
+      "id": "H09",
+      "query": "toy for a baby",
+      "filters": {},
+      "gold": [
+        "B07GXMCWT5"
+      ]
+    },
+    {
+      "id": "H10",
+      "query": "science kit",
+      "filters": {},
+      "gold": [
+        "B008AK6DAS"
+      ]
+    },
+    {
+      "id": "H11",
+      "query": "model airplane kit",
+      "filters": {},
+      "gold": [
+        "B076Y2SNHM"
+      ]
+    },
+    {
+      "id": "H12",
+      "query": "arts and crafts for kids",
+      "filters": {
+        "budget": 10
+      },
+      "gold": [
+        "B0024P80U6",
+        "0735353913"
+      ]
+    },
+    {
+      "id": "H13",
+      "query": "slime toy",
+      "filters": {},
+      "gold": [
+        "B07PMTQCCY"
+      ]
+    },
+    {
+      "id": "H14",
+      "query": "card game",
+      "filters": {},
+      "gold": [
+        "B07L9K5VDS"
+      ]
+    },
+    {
+      "id": "H15",
+      "query": "collectible statue",
+      "filters": {},
+      "gold": [
+        "B07M7XYMRW",
+        "B077SCH3B2"
+      ]
+    },
+    {
+      "id": "H16",
+      "query": "doll for a little girl",
+      "filters": {},
+      "gold": [
+        "B00RGGGCCQ",
+        "B0756J82GW"
+      ]
+    },
+    {
+      "id": "H17",
+      "query": "toy race track",
+      "filters": {},
+      "gold": [
+        "B07TQNPFL5"
+      ]
+    },
+    {
+      "id": "H18",
+      "query": "wall poster",
+      "filters": {},
+      "gold": [
+        "B07ZGDW3L5"
+      ]
+    },
+    {
+      "id": "H19",
+      "query": "learning to read for preschoolers",
+      "filters": {},
+      "gold": [
+        "B071FH42VT"
+      ]
+    },
+    {
+      "id": "H20",
+      "query": "pretend play doctor for pets",
+      "filters": {},
+      "gold": [
+        "B079C6NV2Y"
+      ]
+    }
+  ],
+  "negatives": [
+    {
+      "id": "N01",
+      "query": "car insurance quote",
+      "filters": {}
+    },
+    {
+      "id": "N02",
+      "query": "prescription eyeglasses",
+      "filters": {}
+    },
+    {
+      "id": "N03",
+      "query": "kitchen sink faucet replacement",
+      "filters": {}
+    },
+    {
+      "id": "N04",
+      "query": "flu vaccine appointment",
+      "filters": {}
+    },
+    {
+      "id": "N05",
+      "query": "laptop battery replacement",
+      "filters": {}
+    },
+    {
+      "id": "N06",
+      "query": "mortgage refinancing",
+      "filters": {}
+    }
+  ],
+  "negatives_48_item_catalog": [
+    {
+      "id": "N01",
+      "query": "telescope",
+      "filters": {}
+    },
+    {
+      "id": "N02",
+      "query": "video game console",
+      "filters": {}
+    },
+    {
+      "id": "N03",
+      "query": "kids bicycle",
+      "filters": {}
+    },
+    {
+      "id": "N04",
+      "query": "electric toothbrush",
+      "filters": {}
+    }
+  ],
+  "negatives_note": "Written on 2026-11-29 for the larger catalog, before any were run. The first four negatives (telescope, video game console, kids bicycle, electric toothbrush) all have toy versions in 6,546 toys, so they no longer have an empty right answer."
+}

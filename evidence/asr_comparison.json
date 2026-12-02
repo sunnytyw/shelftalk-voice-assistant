@@ -1,0 +1,405 @@
+{
+  "backends": {
+    "commands": {
+      "at": "2026-11-29T21:06:30+00:00",
+      "model": "PocketSphinx shopping grammar",
+      "summary": {
+        "clips": 6,
+        "mean_wer": 0.485,
+        "numbers_correct": "2/6",
+        "end_to_end_same_as_text": "3/6",
+        "mean_asr_seconds": 0.25,
+        "mean_asr_seconds_after_first": 0.25
+      },
+      "clips": [
+        {
+          "file": "01.wav",
+          "speaker": "S1",
+          "text": "Find a penguin plush under fifteen dollars.",
+          "heard": "find two penguin plush under fifteen dollars",
+          "error": null,
+          "wer": 0.143,
+          "numbers_correct": false,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a penguin plush under fifteen dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "find two penguin plush under fifteen dollars"
+          },
+          "asr_seconds": 0.27
+        },
+        {
+          "file": "02.wav",
+          "speaker": "S1",
+          "text": "Find a penguin plush under fifty dollars.",
+          "heard": "find me penguin plush under fifty dollars",
+          "error": null,
+          "wer": 0.143,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a penguin plush under fifty dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "find me penguin plush under fifty dollars"
+          },
+          "asr_seconds": 0.26
+        },
+        {
+          "file": "03.wav",
+          "speaker": "S1",
+          "text": "Compare two puzzles under twenty dollars.",
+          "heard": "compare two puzzles under twenty dollars",
+          "error": null,
+          "wer": 0.0,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B07DTTBK5S"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Compare two puzzles under twenty dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B07DTTBK5S"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "compare two puzzles under twenty dollars"
+          },
+          "asr_seconds": 0.25
+        },
+        {
+          "file": "04.wav",
+          "speaker": "S1",
+          "text": "Find a puzzle between 350 and 450 pieces.",
+          "heard": "find two jigsaw toys under fifty dollars",
+          "error": null,
+          "wer": 0.875,
+          "numbers_correct": false,
+          "end_to_end_same": false,
+          "expected": {
+            "status": "no_match",
+            "top": [],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a puzzle between 350 and 450 pieces."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B00AEDYT96"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "find two jigsaw toys under fifty dollars"
+          },
+          "asr_seconds": 0.25
+        },
+        {
+          "file": "05.wav",
+          "speaker": "S1",
+          "text": "What's the current price of this penguin plush?",
+          "heard": "show two plush under ten dollars",
+          "error": null,
+          "wer": 1.0,
+          "numbers_correct": false,
+          "end_to_end_same": false,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search",
+              "web.search",
+              "web.search",
+              "web.search"
+            ],
+            "heard": "What's the current price of this penguin plush?"
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B00EXATPK4"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "show two plush under ten dollars"
+          },
+          "asr_seconds": 0.24
+        },
+        {
+          "file": "06.wav",
+          "speaker": "S1",
+          "text": "Find me a wooden puzzle under fifteen dollars.",
+          "heard": "show two poodle puzzles under fifty dollars",
+          "error": null,
+          "wer": 0.75,
+          "numbers_correct": false,
+          "end_to_end_same": false,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B06XB9DFXS"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find me a wooden puzzle under fifteen dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B06XNKWFWR"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "show two poodle puzzles under fifty dollars"
+          },
+          "asr_seconds": 0.24
+        }
+      ]
+    },
+    "whisper": {
+      "at": "2026-11-29T21:06:50+00:00",
+      "model": "base.en",
+      "summary": {
+        "clips": 6,
+        "mean_wer": 0.085,
+        "numbers_correct": "6/6",
+        "end_to_end_same_as_text": "5/6",
+        "mean_asr_seconds": 0.48,
+        "mean_asr_seconds_after_first": 0.37
+      },
+      "clips": [
+        {
+          "file": "01.wav",
+          "speaker": "S1",
+          "text": "Find a penguin plush under fifteen dollars.",
+          "heard": "fine and penguin plush under $15.",
+          "error": null,
+          "wer": 0.286,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a penguin plush under fifteen dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "fine and penguin plush under $15."
+          },
+          "asr_seconds": 1.02
+        },
+        {
+          "file": "02.wav",
+          "speaker": "S1",
+          "text": "Find a penguin plush under fifty dollars.",
+          "heard": "Find a penguin plush under $50.",
+          "error": null,
+          "wer": 0.0,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a penguin plush under fifty dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a penguin plush under $50."
+          },
+          "asr_seconds": 0.37
+        },
+        {
+          "file": "03.wav",
+          "speaker": "S1",
+          "text": "Compare two puzzles under twenty dollars.",
+          "heard": "Compare two puzzles under $20.",
+          "error": null,
+          "wer": 0.0,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B07DTTBK5S"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Compare two puzzles under twenty dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B07DTTBK5S"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Compare two puzzles under $20."
+          },
+          "asr_seconds": 0.35
+        },
+        {
+          "file": "04.wav",
+          "speaker": "S1",
+          "text": "Find a puzzle between 350 and 450 pieces.",
+          "heard": "Find a puzzle between 350 and 450 pieces.",
+          "error": null,
+          "wer": 0.0,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "no_match",
+            "top": [],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a puzzle between 350 and 450 pieces."
+          },
+          "observed": {
+            "status": "no_match",
+            "top": [],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find a puzzle between 350 and 450 pieces."
+          },
+          "asr_seconds": 0.37
+        },
+        {
+          "file": "05.wav",
+          "speaker": "S1",
+          "text": "What's the current price of this penguin plush?",
+          "heard": "What's the current price of this pant green plush?",
+          "error": null,
+          "wer": 0.222,
+          "numbers_correct": true,
+          "end_to_end_same": false,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B00B4WJB26"
+            ],
+            "tools": [
+              "rag.search",
+              "web.search",
+              "web.search",
+              "web.search"
+            ],
+            "heard": "What's the current price of this penguin plush?"
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B07DJCXSN7"
+            ],
+            "tools": [
+              "rag.search",
+              "web.search"
+            ],
+            "heard": "What's the current price of this pant green plush?"
+          },
+          "asr_seconds": 0.39
+        },
+        {
+          "file": "06.wav",
+          "speaker": "S1",
+          "text": "Find me a wooden puzzle under fifteen dollars.",
+          "heard": "Find me a wooden puzzle under $15.",
+          "error": null,
+          "wer": 0.0,
+          "numbers_correct": true,
+          "end_to_end_same": true,
+          "expected": {
+            "status": "matched",
+            "top": [
+              "B06XB9DFXS"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find me a wooden puzzle under fifteen dollars."
+          },
+          "observed": {
+            "status": "matched",
+            "top": [
+              "B06XB9DFXS"
+            ],
+            "tools": [
+              "rag.search"
+            ],
+            "heard": "Find me a wooden puzzle under $15."
+          },
+          "asr_seconds": 0.37
+        }
+      ]
+    }
+  }
+}

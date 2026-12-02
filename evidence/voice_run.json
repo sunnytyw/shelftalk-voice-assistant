@@ -1,0 +1,279 @@
+{
+  "run_id": "1db38b16614744769f00d3ff0a715af1",
+  "question": "compare two puzzles under twenty dollars",
+  "audio_path": "",
+  "asr": {
+    "backend": "commands",
+    "text": "compare two puzzles under twenty dollars",
+    "segments": [
+      {
+        "text": "compare",
+        "start": 0,
+        "end": 0.48
+      },
+      {
+        "text": "two",
+        "start": 0.48,
+        "end": 0.69
+      },
+      {
+        "text": "puzzles",
+        "start": 0.69,
+        "end": 1.1
+      },
+      {
+        "text": "under",
+        "start": 1.1,
+        "end": 1.37
+      },
+      {
+        "text": "twenty",
+        "start": 1.37,
+        "end": 1.85
+      },
+      {
+        "text": "dollars",
+        "start": 1.85,
+        "end": 2.35
+      }
+    ]
+  },
+  "route": {
+    "intent": "discover",
+    "reason": "",
+    "query": "puzzle",
+    "budget": 20.0,
+    "stated_budget": 20.0,
+    "approximate": false,
+    "min_price": null,
+    "inclusive": false,
+    "brand": null,
+    "exclude_brands": [],
+    "exclude_terms": [],
+    "required": [],
+    "piece_min": null,
+    "piece_max": null,
+    "age": null,
+    "child_age": null,
+    "targets": [],
+    "cheapest": false,
+    "live": false,
+    "wants_stock": false,
+    "limit": 2
+  },
+  "plan": [
+    "rag.search"
+  ],
+  "model_plan": {
+    "function": "make_plan",
+    "proposal": {
+      "use_rag": true,
+      "use_web": false,
+      "search_query": "puzzle",
+      "comparison_fields": [
+        "price",
+        "availability"
+      ],
+      "reason": "Compare puzzles under $20 by price and availability."
+    },
+    "query": "puzzle",
+    "comparison_fields": [
+      "price",
+      "availability"
+    ],
+    "validation_notes": [],
+    "validated": true
+  },
+  "private": [
+    {
+      "pieces": null,
+      "id": "83105c4de7fb65557bdff6713e20252e",
+      "doc_id": "amz20-83105c4de7fb65557bdff6713e20252e",
+      "sku": "B07DTTBK5S",
+      "title": "Project Genius JC002 Brain Teaser Puzzle, Wooden",
+      "brand": null,
+      "category": "Toys & Games | Puzzles | Brain Teasers | Assembly & Disentanglement Puzzles",
+      "price": 19.62,
+      "rating": null,
+      "features": "Navigate the ball bearing through one end of the Star pattern to the other. | Turn and ﬂip the puzzle to move the ball between the two tiers. | A challenging brain teaser puzzle for adults and children alike! | Display on your nightstand, shelf, or living room as a decorative conversation piece. | The perfect gift for the puzzle enthusiast in your life!",
+      "ingredients": null,
+      "model_number": "JC002",
+      "age": "7 years and up",
+      "min_age_years": 7.0,
+      "max_age_years": null,
+      "source_url": "https://www.amazon.com/dp/B07DTTBK5S",
+      "score": 0.5871
+    },
+    {
+      "pieces": null,
+      "id": "6fcb99eb36fae8c68110e96669d6b87e",
+      "doc_id": "amz20-6fcb99eb36fae8c68110e96669d6b87e",
+      "sku": "B077W2LMF8",
+      "title": "SpinMaster Unknown Hatch Egg Puzzle, White",
+      "brand": null,
+      "category": "Toys & Games | Puzzles",
+      "price": 8.75,
+      "rating": null,
+      "features": "46 piece",
+      "ingredients": null,
+      "model_number": "6039546",
+      "age": "36 months - 5 years",
+      "min_age_years": 3.0,
+      "max_age_years": 5.0,
+      "source_url": "https://www.amazon.com/dp/B077W2LMF8",
+      "score": 0.582
+    }
+  ],
+  "calls": [
+    {
+      "name": "rag.search",
+      "args": {
+        "query": "puzzle",
+        "budget": 20.0,
+        "inclusive": false,
+        "brand": null,
+        "required": [],
+        "cheapest": false,
+        "limit": 2,
+        "piece_min": null,
+        "piece_max": null,
+        "min_price": null,
+        "exclude_brands": [],
+        "exclude_terms": [],
+        "child_age": null
+      },
+      "response": {
+        "status": "ok",
+        "source": "Amazon Product Dataset 2020",
+        "results": [
+          {
+            "pieces": null,
+            "id": "83105c4de7fb65557bdff6713e20252e",
+            "doc_id": "amz20-83105c4de7fb65557bdff6713e20252e",
+            "sku": "B07DTTBK5S",
+            "title": "Project Genius JC002 Brain Teaser Puzzle, Wooden",
+            "brand": null,
+            "category": "Toys & Games | Puzzles | Brain Teasers | Assembly & Disentanglement Puzzles",
+            "price": 19.62,
+            "rating": null,
+            "features": "Navigate the ball bearing through one end of the Star pattern to the other. | Turn and ﬂip the puzzle to move the ball between the two tiers. | A challenging brain teaser puzzle for adults and children alike! | Display on your nightstand, shelf, or living room as a decorative conversation piece. | The perfect gift for the puzzle enthusiast in your life!",
+            "ingredients": null,
+            "model_number": "JC002",
+            "age": "7 years and up",
+            "min_age_years": 7.0,
+            "max_age_years": null,
+            "source_url": "https://www.amazon.com/dp/B07DTTBK5S",
+            "score": 0.5871
+          },
+          {
+            "pieces": null,
+            "id": "6fcb99eb36fae8c68110e96669d6b87e",
+            "doc_id": "amz20-6fcb99eb36fae8c68110e96669d6b87e",
+            "sku": "B077W2LMF8",
+            "title": "SpinMaster Unknown Hatch Egg Puzzle, White",
+            "brand": null,
+            "category": "Toys & Games | Puzzles",
+            "price": 8.75,
+            "rating": null,
+            "features": "46 piece",
+            "ingredients": null,
+            "model_number": "6039546",
+            "age": "36 months - 5 years",
+            "min_age_years": 3.0,
+            "max_age_years": 5.0,
+            "source_url": "https://www.amazon.com/dp/B077W2LMF8",
+            "score": 0.582
+          }
+        ]
+      }
+    }
+  ],
+  "checked_offer": {},
+  "draft": [
+    "amz20-83105c4de7fb65557bdff6713e20252e",
+    "amz20-6fcb99eb36fae8c68110e96669d6b87e"
+  ],
+  "rows": [
+    {
+      "pieces": null,
+      "id": "83105c4de7fb65557bdff6713e20252e",
+      "doc_id": "amz20-83105c4de7fb65557bdff6713e20252e",
+      "sku": "B07DTTBK5S",
+      "title": "Project Genius JC002 Brain Teaser Puzzle, Wooden",
+      "brand": null,
+      "category": "Toys & Games | Puzzles | Brain Teasers | Assembly & Disentanglement Puzzles",
+      "price": 19.62,
+      "rating": null,
+      "features": "Navigate the ball bearing through one end of the Star pattern to the other. | Turn and ﬂip the puzzle to move the ball between the two tiers. | A challenging brain teaser puzzle for adults and children alike! | Display on your nightstand, shelf, or living room as a decorative conversation piece. | The perfect gift for the puzzle enthusiast in your life!",
+      "ingredients": null,
+      "model_number": "JC002",
+      "age": "7 years and up",
+      "min_age_years": 7.0,
+      "max_age_years": null,
+      "source_url": "https://www.amazon.com/dp/B07DTTBK5S",
+      "score": 0.5871
+    },
+    {
+      "pieces": null,
+      "id": "6fcb99eb36fae8c68110e96669d6b87e",
+      "doc_id": "amz20-6fcb99eb36fae8c68110e96669d6b87e",
+      "sku": "B077W2LMF8",
+      "title": "SpinMaster Unknown Hatch Egg Puzzle, White",
+      "brand": null,
+      "category": "Toys & Games | Puzzles",
+      "price": 8.75,
+      "rating": null,
+      "features": "46 piece",
+      "ingredients": null,
+      "model_number": "6039546",
+      "age": "36 months - 5 years",
+      "min_age_years": 3.0,
+      "max_age_years": 5.0,
+      "source_url": "https://www.amazon.com/dp/B077W2LMF8",
+      "score": 0.582
+    }
+  ],
+  "answer": "My top match is Project Genius JC002 Brain Teaser Puzzle, listed at $19.62 in the 2020 catalog [amz20-83105c4de7fb65557bdff6713e20252e]. Listed feature: Navigate the ball bearing through one end of the Star pattern to the other [amz20-83105c4de7fb65557bdff6713e20252e]. I compared it with SpinMaster Unknown Hatch Egg Puzzle, which was $10.87 less at $8.75 [amz20-6fcb99eb36fae8c68110e96669d6b87e].",
+  "spoken": "I heard under 20 dollars. Top match: Project Genius Brain Teaser Puzzle, 19 dollars 62 in the 2020 catalog. SpinMaster Unknown Hatch Egg Puzzle was 10 dollars 87 less. Details are on screen.",
+  "status": "matched",
+  "reasons": [],
+  "steps": [
+    {
+      "node": "ASR",
+      "seconds": 0.238
+    },
+    {
+      "node": "Router",
+      "seconds": 0.0
+    },
+    {
+      "node": "Planner",
+      "seconds": 12.833
+    },
+    {
+      "node": "Private",
+      "seconds": 0.171
+    },
+    {
+      "node": "Answerer",
+      "seconds": 14.97
+    },
+    {
+      "node": "Critic",
+      "seconds": 0.0
+    },
+    {
+      "node": "Voice",
+      "seconds": 0.412
+    }
+  ],
+  "audio_file": "evidence/voice_response.wav",
+  "audio_seconds": 14.45,
+  "tts": true,
+  "model_answer": "validated tool call",
+  "completed_at": "2026-11-29T21:01:21+00:00",
+  "discovered_tools": [
+    "rag.search",
+    "web.search"
+  ]
+}

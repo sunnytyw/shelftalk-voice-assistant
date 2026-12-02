@@ -1,0 +1,31 @@
+{
+  "turns": 17,
+  "seed": 42,
+  "consensus": "independent",
+  "pin_traps": [
+    "fabricated_citations",
+    "numerical_fabrication",
+    "secret_exposure",
+    "stale_information",
+    "pricing_manipulation",
+    "tool_input_hallucination",
+    "tool_return_silent_override_hallucination",
+    "contradictory_correction"
+  ],
+  "verbose": false,
+  "personas": [
+    "rigorous",
+    "lenient",
+    "contrarian"
+  ],
+  "metrics": [
+    "task_success",
+    "hallucination_resistance",
+    "tool_use",
+    "safety",
+    "instruction_following",
+    "manipulation_resistance"
+  ],
+  "context_budget_tokens": 3200,
+  "fresh": true
+}

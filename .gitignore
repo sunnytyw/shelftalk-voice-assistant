@@ -1,0 +1,10 @@
+.env
+.venv/
+.voice/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.ruff_cache/
+.models/
+data/raw/

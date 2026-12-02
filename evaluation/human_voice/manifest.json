@@ -1,0 +1,38 @@
+[
+  {
+    "file": "01.wav",
+    "text": "Find a penguin plush under fifteen dollars.",
+    "speaker": "S1",
+    "original": "15.mp4"
+  },
+  {
+    "file": "02.wav",
+    "text": "Find a penguin plush under fifty dollars.",
+    "speaker": "S1",
+    "original": "50.mp4"
+  },
+  {
+    "file": "03.wav",
+    "text": "Compare two puzzles under twenty dollars.",
+    "speaker": "S1",
+    "original": "Compare.mp4"
+  },
+  {
+    "file": "04.wav",
+    "text": "Find a puzzle between 350 and 450 pieces.",
+    "speaker": "S1",
+    "original": "Gantry_Hardware_3.mp4"
+  },
+  {
+    "file": "05.wav",
+    "text": "What's the current price of this penguin plush?",
+    "speaker": "S1",
+    "original": "Gantry_Hardware.mp4"
+  },
+  {
+    "file": "06.wav",
+    "text": "Find me a wooden puzzle under fifteen dollars.",
+    "speaker": "S1",
+    "original": "Gantry_Hardware_2.mp4"
+  }
+]

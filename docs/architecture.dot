@@ -1,0 +1,18 @@
+digraph ShelfTalk {
+  graph [rankdir=LR,bgcolor="white",pad=".3",nodesep=".35",ranksep=".45",dpi=200];
+  node [shape=box,style="rounded,filled",fontname="Helvetica",fontsize=13,color="#9fb9ba",fillcolor="#f0f7f6",margin=".18,.12"];
+  edge [color="#426268",fontname="Helvetica",fontsize=11,fontcolor="#426268"];
+  asr [label="ASR\nWhisper / PocketSphinx"];
+  router [label="Router\nbudget · range · exclusions\nsafety · scope"];
+  planner [label="Planner\nQwen make_plan\n+ rule validation"];
+  rag [label="rag.search (MCP)\nMiniLM + keywords\n+ metadata filters"];
+  web [label="web.search (MCP)\nup to 3 candidates\ncache · rate limit"];
+  answer [label="Answerer\nranks evidence IDs"];
+  critic [label="Critic\nconstraints · citations\n2020 vs live price"];
+  tts [label="Voice + UI\n≤15 s summary\ntable · sources"];
+  asr -> router -> planner -> rag;
+  rag -> web [label="live request"];
+  rag -> answer [label="catalog only"];
+  web -> answer -> critic -> tts;
+  router -> critic [label="clarify / decline / emergency", constraint=false, style=dashed];
+}

@@ -1,0 +1,3021 @@
+{
+  "at": "2026-11-29T20:55:48+00:00",
+  "catalog_size": 6546,
+  "metric_note": "Pooled relevance judgments; see evaluation/relevance_labels.json.",
+  "summary": [
+    {
+      "mode": "keyword",
+      "dev": {
+        "p_at_3": 0.7,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "constraint_accuracy": 1.0
+      },
+      "heldout": {
+        "p_at_3": 0.667,
+        "hit_at_3": 0.85,
+        "mrr_at_3": 0.733,
+        "constraint_accuracy": 1.0
+      },
+      "negatives_correctly_empty": "2/6"
+    },
+    {
+      "mode": "lsa",
+      "dev": {
+        "p_at_3": 0.333,
+        "hit_at_3": 0.4,
+        "mrr_at_3": 0.4,
+        "constraint_accuracy": 1.0
+      },
+      "heldout": {
+        "p_at_3": 0.583,
+        "hit_at_3": 0.65,
+        "mrr_at_3": 0.625,
+        "constraint_accuracy": 1.0
+      },
+      "negatives_correctly_empty": "3/6"
+    },
+    {
+      "mode": "v1",
+      "dev": {
+        "p_at_3": 0.7,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "constraint_accuracy": 1.0
+      },
+      "heldout": {
+        "p_at_3": 0.783,
+        "hit_at_3": 0.9,
+        "mrr_at_3": 0.867,
+        "constraint_accuracy": 1.0
+      },
+      "negatives_correctly_empty": "6/6"
+    },
+    {
+      "mode": "dense",
+      "dev": {
+        "p_at_3": 0.533,
+        "hit_at_3": 0.8,
+        "mrr_at_3": 0.733,
+        "constraint_accuracy": 1.0
+      },
+      "heldout": {
+        "p_at_3": 0.833,
+        "hit_at_3": 0.9,
+        "mrr_at_3": 0.9,
+        "constraint_accuracy": 1.0
+      },
+      "negatives_correctly_empty": "5/6"
+    },
+    {
+      "mode": "hybrid",
+      "dev": {
+        "p_at_3": 0.667,
+        "hit_at_3": 1.0,
+        "mrr_at_3": 1.0,
+        "constraint_accuracy": 1.0
+      },
+      "heldout": {
+        "p_at_3": 0.883,
+        "hit_at_3": 0.95,
+        "mrr_at_3": 0.95,
+        "constraint_accuracy": 1.0
+      },
+      "negatives_correctly_empty": "5/6"
+    }
+  ],
+  "first_submission_48_items": {
+    "heldout": {
+      "recall_at_3": 0.5,
+      "mrr_at_3": 0.5
+    },
+    "negatives_correctly_empty": "4/4"
+  },
+  "queries": {
+    "keyword": {
+      "dev": [
+        {
+          "id": "D01",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "budget": 20
+          },
+          "retrieved": [
+            "B07G9YDTL4",
+            "B07T442BTG",
+            "B0032VY2XK"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D02",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B01AUPOJAG",
+            "B01AV60QVU",
+            "B00B4WJB26"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D03",
+          "query": "poodle stuffed animal",
+          "filters": {},
+          "retrieved": [
+            "B01BKUF2WE",
+            "B00MC7WLL0",
+            "B01L2S4306"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D04",
+          "query": "wooden puzzle",
+          "filters": {
+            "budget": 15,
+            "required": [
+              "wooden"
+            ]
+          },
+          "retrieved": [
+            "B06XB9DFXS",
+            "B000RAEBL2",
+            "B00HEZ0APE"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D05",
+          "query": "snake soft toy",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B00TV3NLVW",
+            "B000WLZYW6",
+            "B01GXUXKFC"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D06",
+          "query": "magnetic game",
+          "filters": {
+            "brand": "Melissa & Doug"
+          },
+          "retrieved": [
+            "B00P2SL9JG",
+            "B00FZMDAL4",
+            "B000VO3HC8"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D07",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "piece_min": 350,
+            "piece_max": 450
+          },
+          "retrieved": [
+            "B07CPPYF4W",
+            "B071GRMV63",
+            "B00009X3XY"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D08",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 12.29,
+            "inclusive": true
+          },
+          "retrieved": [
+            "B01AUPOJAG",
+            "B01AV60QVU",
+            "B00B4WJB26"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D09",
+          "query": "koala rattle",
+          "filters": {},
+          "retrieved": [
+            "B07GXMCWT5",
+            "B07CSXTHD3",
+            "B07Q198535"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D10",
+          "query": "unicorn coloring roll",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "0735353913"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        }
+      ],
+      "heldout": [
+        {
+          "id": "H01",
+          "query": "stuffed penguin",
+          "filters": {},
+          "retrieved": [
+            "B01AUPOJAG",
+            "B01AV60QVU",
+            "B00B4WJB26"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H02",
+          "query": "cuddly dog toy",
+          "filters": {},
+          "retrieved": [
+            "B00QD75GCG",
+            "B0007WJ1OW",
+            "B000BL24ZC"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H03",
+          "query": "soft toy snake",
+          "filters": {},
+          "retrieved": [
+            "B00JDDPZMS",
+            "B00TV3NLVW",
+            "B076DQVHDJ"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H04",
+          "query": "building blocks for kids",
+          "filters": {},
+          "retrieved": [
+            "B07SBLJ2YC",
+            "B008A07OPG",
+            "B06ZXS81WB"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H05",
+          "query": "remote control car",
+          "filters": {},
+          "retrieved": [
+            "B017AY53K0",
+            "B07788PWMV",
+            "B078RMBSPF"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H06",
+          "query": "board game for adults",
+          "filters": {},
+          "retrieved": [
+            "B01IHOUURI",
+            "B01NCS1183",
+            "B01N7UQXGD"
+          ],
+          "relevant": [
+            0,
+            1,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 0.5,
+          "constraints_ok": true
+        },
+        {
+          "id": "H07",
+          "query": "superhero action figure",
+          "filters": {},
+          "retrieved": [
+            "B07RD2Y27H",
+            "B07KQK1WQ9",
+            "B06XGG6PLW"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H08",
+          "query": "baby rattle",
+          "filters": {},
+          "retrieved": [
+            "B07B7PS7DR",
+            "B002QB2LHQ",
+            "B076N13KZW"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H09",
+          "query": "toy for a baby",
+          "filters": {},
+          "retrieved": [
+            "B00MC7WLL0",
+            "B081ZFL3KY",
+            "B000S1CF4U"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H10",
+          "query": "science kit",
+          "filters": {},
+          "retrieved": [
+            "B07B9STQHW",
+            "B07NSNZKY8",
+            "B071252573"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H11",
+          "query": "model airplane kit",
+          "filters": {},
+          "retrieved": [
+            "B002WXN67W",
+            "B002CIO6VC",
+            "B008GSR4D4"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H12",
+          "query": "arts and crafts for kids",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "B005K0B8WO",
+            "B074XCHZGH",
+            "B07WXZKLF2"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H13",
+          "query": "slime toy",
+          "filters": {},
+          "retrieved": [
+            "B0774B9S9D",
+            "B07PC2G6HH",
+            "B07DWDPRWD"
+          ],
+          "relevant": [
+            0,
+            1,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 0.5,
+          "constraints_ok": true
+        },
+        {
+          "id": "H14",
+          "query": "card game",
+          "filters": {},
+          "retrieved": [
+            "B01IX1KIP4",
+            "B073513HH6",
+            "B07PRPC1JM"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H15",
+          "query": "collectible statue",
+          "filters": {},
+          "retrieved": [
+            "B07NDYQ9V8",
+            "B07D8PRQ1W",
+            "B01HFGBWSK"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H16",
+          "query": "doll for a little girl",
+          "filters": {},
+          "retrieved": [
+            "B081ZFL3KY",
+            "B07MXXY63L",
+            "B01K1J8JDO"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H17",
+          "query": "toy race track",
+          "filters": {},
+          "retrieved": [
+            "B06XK6269C",
+            "B000KLSPTC",
+            "B06Y51B64H"
+          ],
+          "relevant": [
+            0,
+            0,
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 0.3333333333333333,
+          "constraints_ok": true
+        },
+        {
+          "id": "H18",
+          "query": "wall poster",
+          "filters": {},
+          "retrieved": [
+            "B07ZGH71Z4",
+            "B07ZGG6FTW",
+            "B07ZGGBVT3"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H19",
+          "query": "learning to read for preschoolers",
+          "filters": {},
+          "retrieved": [
+            "B000C1FN3Q",
+            "B01LEVX6OA",
+            "B00GFC3E6Y"
+          ],
+          "relevant": [
+            0,
+            0,
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 0.3333333333333333,
+          "constraints_ok": true
+        },
+        {
+          "id": "H20",
+          "query": "pretend play doctor for pets",
+          "filters": {},
+          "retrieved": [
+            "B077MVXQJD",
+            "B07JPDBZNZ",
+            "B000VO3HC8"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        }
+      ]
+    },
+    "lsa": {
+      "dev": [
+        {
+          "id": "D01",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "budget": 20
+          },
+          "retrieved": [
+            "B0762VKT44",
+            "B00D2QEAI2",
+            "B01NAHLZ02"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D02",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B00EXATPK4",
+            "B07RXM57FJ",
+            "B000V0FOY6"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D03",
+          "query": "poodle stuffed animal",
+          "filters": {},
+          "retrieved": [
+            "B0797CDK5L",
+            "B004A2BBIO",
+            "B07RJKTVGT"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D04",
+          "query": "wooden puzzle",
+          "filters": {
+            "budget": 15,
+            "required": [
+              "wooden"
+            ]
+          },
+          "retrieved": [
+            "B00829WFEK",
+            "B0035QHFMC",
+            "B06XB9DFXS"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D05",
+          "query": "snake soft toy",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B000V0FOY6",
+            "B00EXATPK4",
+            "B01N0NZP16"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D06",
+          "query": "magnetic game",
+          "filters": {
+            "brand": "Melissa & Doug"
+          },
+          "retrieved": [
+            "B00P2SL9JG"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D07",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "piece_min": 350,
+            "piece_max": 450
+          },
+          "retrieved": [
+            "B071GRMV63",
+            "B00009X3XY",
+            "B07CPPYF4W"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D08",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 12.29,
+            "inclusive": true
+          },
+          "retrieved": [
+            "B00EXATPK4",
+            "B07RXM57FJ",
+            "B01IPHPOBY"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D09",
+          "query": "koala rattle",
+          "filters": {},
+          "retrieved": [
+            "B075S1211C",
+            "B00ATWW1YM",
+            "B00VXMY0XW"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D10",
+          "query": "unicorn coloring roll",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "B07MJ7N6VW",
+            "B01N3PW989",
+            "B06Y246HXT"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        }
+      ],
+      "heldout": [
+        {
+          "id": "H01",
+          "query": "stuffed penguin",
+          "filters": {},
+          "retrieved": [
+            "B004A2BBIO",
+            "B07RJKTVGT",
+            "B016760TDI"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H02",
+          "query": "cuddly dog toy",
+          "filters": {},
+          "retrieved": [
+            "B0799Q7GHZ",
+            "B07634NDTX",
+            "B07PCH2ZBN"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H03",
+          "query": "soft toy snake",
+          "filters": {},
+          "retrieved": [
+            "B0797CDK5L",
+            "B07RJKTVGT",
+            "B000V0FOY6"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H04",
+          "query": "building blocks for kids",
+          "filters": {},
+          "retrieved": [
+            "B00J98IJIY",
+            "B00DQ8JER8",
+            "B014K26L24"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H05",
+          "query": "remote control car",
+          "filters": {},
+          "retrieved": [
+            "B07788PWMV",
+            "B017AY53K0",
+            "B0018AE7IW"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H06",
+          "query": "board game for adults",
+          "filters": {},
+          "retrieved": [
+            "0786955570",
+            "B00TVQ00BI",
+            "B01BDK1O64"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H07",
+          "query": "superhero action figure",
+          "filters": {},
+          "retrieved": [
+            "B079KBN6VF",
+            "B07F2FTK84",
+            "B074VB1VVH"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H08",
+          "query": "baby rattle",
+          "filters": {},
+          "retrieved": [
+            "B00S60BOS8",
+            "B00IR4F272",
+            "B00ATWW1YM"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H09",
+          "query": "toy for a baby",
+          "filters": {},
+          "retrieved": [
+            "B01D92ZDOI",
+            "B00S60BOS8",
+            "B00IR4F272"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H10",
+          "query": "science kit",
+          "filters": {},
+          "retrieved": [
+            "B00G3E34WS",
+            "B01H2FDJZI",
+            "B00CBZ41Y8"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H11",
+          "query": "model airplane kit",
+          "filters": {},
+          "retrieved": [
+            "B00ILV9II0",
+            "B07TTF5HLB",
+            "B009AG9DBC"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H12",
+          "query": "arts and crafts for kids",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "B01H8P41RW",
+            "B071P15X8Z",
+            "B01CWM4FPE"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H13",
+          "query": "slime toy",
+          "filters": {},
+          "retrieved": [
+            "B07X3Q51G7",
+            "B07NRFGZG4",
+            "B073ZL592K"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H14",
+          "query": "card game",
+          "filters": {},
+          "retrieved": [
+            "B000UC8BPE",
+            "B07L9K5VDS",
+            "B06XB2M6L4"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H15",
+          "query": "collectible statue",
+          "filters": {},
+          "retrieved": [
+            "B00HKU35L4",
+            "B07NRDCTP2",
+            "B01N43MWVX"
+          ],
+          "relevant": [
+            0,
+            1,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 0.5,
+          "constraints_ok": true
+        },
+        {
+          "id": "H16",
+          "query": "doll for a little girl",
+          "filters": {},
+          "retrieved": [
+            "B07CRYDZ8X",
+            "B07C2BR7JT",
+            "0859538362"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H17",
+          "query": "toy race track",
+          "filters": {},
+          "retrieved": [
+            "B000FCM1IC",
+            "B000I1QKIW",
+            "B06XK6269C"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H18",
+          "query": "wall poster",
+          "filters": {},
+          "retrieved": [
+            "B07ZGG7SQD",
+            "B081SJDZK7",
+            "B081SJ7CR7"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H19",
+          "query": "learning to read for preschoolers",
+          "filters": {},
+          "retrieved": [
+            "B01LXQ2NX7",
+            "B00B48GLA0",
+            "B077BY4K9Z"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H20",
+          "query": "pretend play doctor for pets",
+          "filters": {},
+          "retrieved": [
+            "B0036YJLJS",
+            "B0037LIZKQ",
+            "B06XXGPBG8"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        }
+      ]
+    },
+    "v1": {
+      "dev": [
+        {
+          "id": "D01",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "budget": 20
+          },
+          "retrieved": [
+            "B0762VKT44",
+            "B00D2QEAI2",
+            "B01NAHLZ02"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D02",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B01AV60QVU",
+            "B01AUPOJAG",
+            "B0749VGRQ3"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D03",
+          "query": "poodle stuffed animal",
+          "filters": {},
+          "retrieved": [
+            "B01BKUF2WE"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D04",
+          "query": "wooden puzzle",
+          "filters": {
+            "budget": 15,
+            "required": [
+              "wooden"
+            ]
+          },
+          "retrieved": [
+            "B06XB9DFXS",
+            "B01MV0P6OG",
+            "B01B1UE0QC"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D05",
+          "query": "snake soft toy",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B00TV3NLVW"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D06",
+          "query": "magnetic game",
+          "filters": {
+            "brand": "Melissa & Doug"
+          },
+          "retrieved": [
+            "B00P2SL9JG",
+            "B00FZMDAL4",
+            "B07VKQ2HDY"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D07",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "piece_min": 350,
+            "piece_max": 450
+          },
+          "retrieved": [
+            "B071GRMV63",
+            "B07CPPYF4W",
+            "B00009X3XY"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D08",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 12.29,
+            "inclusive": true
+          },
+          "retrieved": [
+            "B01AV60QVU",
+            "B01AUPOJAG",
+            "B00B4WJB26"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D09",
+          "query": "koala rattle",
+          "filters": {},
+          "retrieved": [
+            "B07GXMCWT5",
+            "B07CSXTHD3"
+          ],
+          "relevant": [
+            1,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D10",
+          "query": "unicorn coloring roll",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "0735353913"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        }
+      ],
+      "heldout": [
+        {
+          "id": "H01",
+          "query": "stuffed penguin",
+          "filters": {},
+          "retrieved": [
+            "B01AV60QVU",
+            "B01AUPOJAG",
+            "B01N1W51P8"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H02",
+          "query": "cuddly dog toy",
+          "filters": {},
+          "retrieved": [
+            "B00QD75GCG",
+            "B000PB3U1A",
+            "B0799Q7GHZ"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H03",
+          "query": "soft toy snake",
+          "filters": {},
+          "retrieved": [
+            "B076DQVHDJ",
+            "B00TV3NLVW",
+            "B07B3VPDV6"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H04",
+          "query": "building blocks for kids",
+          "filters": {},
+          "retrieved": [
+            "B00DQ8JER8",
+            "B014K26L24",
+            "B06ZXS81WB"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H05",
+          "query": "remote control car",
+          "filters": {},
+          "retrieved": [
+            "B07788PWMV",
+            "B017AY53K0",
+            "B078RMBSPF"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H06",
+          "query": "board game for adults",
+          "filters": {},
+          "retrieved": [
+            "0786955570",
+            "B00TVQ00BI",
+            "B01BDK1O64"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H07",
+          "query": "superhero action figure",
+          "filters": {},
+          "retrieved": [
+            "B01N29K7LS",
+            "B01N5WI9J5"
+          ],
+          "relevant": [
+            1,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H08",
+          "query": "baby rattle",
+          "filters": {},
+          "retrieved": [
+            "B075S1211C",
+            "B076N13KZW",
+            "B07B7PS7DR"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H09",
+          "query": "toy for a baby",
+          "filters": {},
+          "retrieved": [
+            "B00IWU3B2Y",
+            "B076N13KZW",
+            "B07B7PS7DR"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H10",
+          "query": "science kit",
+          "filters": {},
+          "retrieved": [
+            "B01H2FDJZI",
+            "B01CJKRRW2",
+            "B0764H4ZTK"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H11",
+          "query": "model airplane kit",
+          "filters": {},
+          "retrieved": [
+            "B00CA0VV7O",
+            "B008GSR4D4",
+            "B005K7LHUU"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H12",
+          "query": "arts and crafts for kids",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "B0012F6678",
+            "B01D29Z7J4",
+            "B07WXZKLF2"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H13",
+          "query": "slime toy",
+          "filters": {},
+          "retrieved": [
+            "B07X3Q51G7",
+            "B07NRFGZG4",
+            "B073ZL592K"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H14",
+          "query": "card game",
+          "filters": {},
+          "retrieved": [
+            "B000UC8BPE",
+            "B07L9K5VDS",
+            "B06XB2M6L4"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H15",
+          "query": "collectible statue",
+          "filters": {},
+          "retrieved": [
+            "B07NRDCTP2",
+            "B01N43MWVX",
+            "B00CEXHFBI"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H16",
+          "query": "doll for a little girl",
+          "filters": {},
+          "retrieved": [
+            "B071JPJDZ8",
+            "B07PNCRZDS",
+            "B01EOA7ZHC"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H17",
+          "query": "toy race track",
+          "filters": {},
+          "retrieved": [
+            "B06XK6269C",
+            "B000KLSPTC",
+            "B06Y51B64H"
+          ],
+          "relevant": [
+            0,
+            0,
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 0.3333333333333333,
+          "constraints_ok": true
+        },
+        {
+          "id": "H18",
+          "query": "wall poster",
+          "filters": {},
+          "retrieved": [
+            "B07ZGG7SQD",
+            "B081SJDZK7",
+            "B081SJ7CR7"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H19",
+          "query": "learning to read for preschoolers",
+          "filters": {},
+          "retrieved": [],
+          "relevant": [],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H20",
+          "query": "pretend play doctor for pets",
+          "filters": {},
+          "retrieved": [],
+          "relevant": [],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        }
+      ]
+    },
+    "dense": {
+      "dev": [
+        {
+          "id": "D01",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "budget": 20
+          },
+          "retrieved": [
+            "B00AEDYT96",
+            "B005HMK81M",
+            "B00STAZ2V0"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D02",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B00B4WJB26",
+            "B01AUPOJAG",
+            "B000GBMHAY"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D03",
+          "query": "poodle stuffed animal",
+          "filters": {},
+          "retrieved": [
+            "B07HSJSJMH",
+            "B00L36W2VU",
+            "B00EE7C288"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D04",
+          "query": "wooden puzzle",
+          "filters": {
+            "budget": 15,
+            "required": [
+              "wooden"
+            ]
+          },
+          "retrieved": [
+            "B004XRCS6K",
+            "B0012FXJ7S",
+            "B06XB9DFXS"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D05",
+          "query": "snake soft toy",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B01LWNP10P",
+            "B07TL9C3SL",
+            "B00TV3NLVW"
+          ],
+          "relevant": [
+            0,
+            0,
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 0.3333333333333333,
+          "constraints_ok": true
+        },
+        {
+          "id": "D06",
+          "query": "magnetic game",
+          "filters": {
+            "brand": "Melissa & Doug"
+          },
+          "retrieved": [
+            "B00P2SL9JG",
+            "B07VQJ35T2",
+            "B07VKQ2HDY"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D07",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "piece_min": 350,
+            "piece_max": 450
+          },
+          "retrieved": [],
+          "relevant": [],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D08",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 12.29,
+            "inclusive": true
+          },
+          "retrieved": [
+            "B00B4WJB26",
+            "B01AUPOJAG",
+            "B01AV60QVU"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D09",
+          "query": "koala rattle",
+          "filters": {},
+          "retrieved": [
+            "B07GXMCWT5",
+            "B07CSXTHD3",
+            "B00IR4F272"
+          ],
+          "relevant": [
+            1,
+            0,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D10",
+          "query": "unicorn coloring roll",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "0735353913",
+            "B07NPMSPWF"
+          ],
+          "relevant": [
+            1,
+            0
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        }
+      ],
+      "heldout": [
+        {
+          "id": "H01",
+          "query": "stuffed penguin",
+          "filters": {},
+          "retrieved": [
+            "B00B4WJB26",
+            "B01AUPOJAG",
+            "B000GBMHAY"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H02",
+          "query": "cuddly dog toy",
+          "filters": {},
+          "retrieved": [
+            "B06XN6HN1M",
+            "B07PZF8SJZ",
+            "B07HSJSJMH"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H03",
+          "query": "soft toy snake",
+          "filters": {},
+          "retrieved": [
+            "B076DQVHDJ",
+            "B01LWNP10P",
+            "B07B3VPDV6"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H04",
+          "query": "building blocks for kids",
+          "filters": {},
+          "retrieved": [
+            "B00FQAMZY8",
+            "B005AY1Z5A",
+            "B07GXGYKF5"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H05",
+          "query": "remote control car",
+          "filters": {},
+          "retrieved": [
+            "B0018AE7IW",
+            "B01ARERJ34",
+            "B004M63CNU"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H06",
+          "query": "board game for adults",
+          "filters": {},
+          "retrieved": [
+            "B007XOY0UW",
+            "B01B2O2NS4",
+            "B00845S18G"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H07",
+          "query": "superhero action figure",
+          "filters": {},
+          "retrieved": [
+            "B078KTV8KR",
+            "B07GTBCN3Q",
+            "B07NQGQQ9G"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H08",
+          "query": "baby rattle",
+          "filters": {},
+          "retrieved": [
+            "B00ATWW1YM",
+            "B07NXK368S",
+            "B00IR4F272"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H09",
+          "query": "toy for a baby",
+          "filters": {},
+          "retrieved": [
+            "B00DPFM9D8",
+            "B00NQQTWJK",
+            "B002EIS58U"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H10",
+          "query": "science kit",
+          "filters": {},
+          "retrieved": [
+            "B00008ZCDO",
+            "1886978034",
+            "B07G38D45X"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H11",
+          "query": "model airplane kit",
+          "filters": {},
+          "retrieved": [
+            "B005K7LHUU",
+            "B07N89ST5Z",
+            "B00CA0VV7O"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H12",
+          "query": "arts and crafts for kids",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "B000P6Q7ME",
+            "B0024P80U6",
+            "B005K0B8WO"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H13",
+          "query": "slime toy",
+          "filters": {},
+          "retrieved": [
+            "B07NRFGZG4",
+            "B0776NW4FR",
+            "B07X3Q51G7"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H14",
+          "query": "card game",
+          "filters": {},
+          "retrieved": [
+            "B011IHMX1C",
+            "B000G5U4T6",
+            "B000MVDLE4"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H15",
+          "query": "collectible statue",
+          "filters": {},
+          "retrieved": [
+            "B07PL9VK46",
+            "B07FNHGTMQ",
+            "B01HFGBWSK"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H16",
+          "query": "doll for a little girl",
+          "filters": {},
+          "retrieved": [
+            "B07C2BR7JT",
+            "B002JXQ280",
+            "B0787T9LHD"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H17",
+          "query": "toy race track",
+          "filters": {},
+          "retrieved": [
+            "B01L630XGA",
+            "B01I0E436O",
+            "B01C35QCGA"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H18",
+          "query": "wall poster",
+          "filters": {},
+          "retrieved": [
+            "B081SJDZK7",
+            "B07V8NXCXJ",
+            "B07ZGG7SQD"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H19",
+          "query": "learning to read for preschoolers",
+          "filters": {},
+          "retrieved": [
+            "B00GFC3E6Y",
+            "B0033PRGJM",
+            "B015SIDPB4"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H20",
+          "query": "pretend play doctor for pets",
+          "filters": {},
+          "retrieved": [
+            "B081S541D9",
+            "B00UAYBYTC",
+            "B07GT5ZMYY"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        }
+      ]
+    },
+    "hybrid": {
+      "dev": [
+        {
+          "id": "D01",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "budget": 20
+          },
+          "retrieved": [
+            "B00AEDYT96",
+            "B005HMK81M",
+            "B00STAZ2V0"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D02",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B00B4WJB26",
+            "B01AUPOJAG",
+            "B0749VGRQ3"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D03",
+          "query": "poodle stuffed animal",
+          "filters": {},
+          "retrieved": [
+            "B01BKUF2WE"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D04",
+          "query": "wooden puzzle",
+          "filters": {
+            "budget": 15,
+            "required": [
+              "wooden"
+            ]
+          },
+          "retrieved": [
+            "B06XB9DFXS",
+            "B00HEZ0APE",
+            "B000B9RHYC"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D05",
+          "query": "snake soft toy",
+          "filters": {
+            "budget": 15
+          },
+          "retrieved": [
+            "B00TV3NLVW"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D06",
+          "query": "magnetic game",
+          "filters": {
+            "brand": "Melissa & Doug"
+          },
+          "retrieved": [
+            "B00P2SL9JG",
+            "B00FZMDAL4"
+          ],
+          "relevant": [
+            1,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D07",
+          "query": "jigsaw puzzle",
+          "filters": {
+            "piece_min": 350,
+            "piece_max": 450
+          },
+          "retrieved": [
+            "B07CPPYF4W",
+            "B071GRMV63"
+          ],
+          "relevant": [
+            1,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D08",
+          "query": "penguin plush",
+          "filters": {
+            "budget": 12.29,
+            "inclusive": true
+          },
+          "retrieved": [
+            "B00B4WJB26",
+            "B01AUPOJAG",
+            "B01AV60QVU"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D09",
+          "query": "koala rattle",
+          "filters": {},
+          "retrieved": [
+            "B07GXMCWT5"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "D10",
+          "query": "unicorn coloring roll",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "0735353913"
+          ],
+          "relevant": [
+            1
+          ],
+          "p_at_3": 0.3333333333333333,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        }
+      ],
+      "heldout": [
+        {
+          "id": "H01",
+          "query": "stuffed penguin",
+          "filters": {},
+          "retrieved": [
+            "B00B4WJB26",
+            "B01AUPOJAG",
+            "B0749VGRQ3"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H02",
+          "query": "cuddly dog toy",
+          "filters": {},
+          "retrieved": [
+            "B0007WJ1OW",
+            "B000BL24ZC",
+            "B00QD75GCG"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H03",
+          "query": "soft toy snake",
+          "filters": {},
+          "retrieved": [
+            "B076DQVHDJ",
+            "B07B3VPDV6",
+            "B00TV3NLVW"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H04",
+          "query": "building blocks for kids",
+          "filters": {},
+          "retrieved": [
+            "B005AY1Z5A",
+            "B07GXGYKF5",
+            "B07SBLJ2YC"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H05",
+          "query": "remote control car",
+          "filters": {},
+          "retrieved": [
+            "B078RMBSPF",
+            "B017AY53K0",
+            "B07788PWMV"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H06",
+          "query": "board game for adults",
+          "filters": {},
+          "retrieved": [
+            "B007XOY0UW",
+            "B01B2O2NS4",
+            "B00845S18G"
+          ],
+          "relevant": [
+            0,
+            0,
+            0
+          ],
+          "p_at_3": 0.0,
+          "hit_at_3": false,
+          "rr_at_3": 0.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H07",
+          "query": "superhero action figure",
+          "filters": {},
+          "retrieved": [
+            "B078KTV8KR",
+            "B07GTBCN3Q",
+            "B01IKOZ6NS"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H08",
+          "query": "baby rattle",
+          "filters": {},
+          "retrieved": [
+            "B002QB2LHQ",
+            "B07B7PS7DR",
+            "B07TL9C3SL"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H09",
+          "query": "toy for a baby",
+          "filters": {},
+          "retrieved": [
+            "B00DPFM9D8",
+            "B00NQQTWJK",
+            "B077115NJ8"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H10",
+          "query": "science kit",
+          "filters": {},
+          "retrieved": [
+            "B00008ZCDO",
+            "B07G38D45X",
+            "B0764H4ZTK"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H11",
+          "query": "model airplane kit",
+          "filters": {},
+          "retrieved": [
+            "B005K7LHUU",
+            "B00CA0VV7O",
+            "B001I7W8F4"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H12",
+          "query": "arts and crafts for kids",
+          "filters": {
+            "budget": 10
+          },
+          "retrieved": [
+            "B005K0B8WO",
+            "B07WXZKLF2",
+            "B0012F6678"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H13",
+          "query": "slime toy",
+          "filters": {},
+          "retrieved": [
+            "B07NRFGZG4",
+            "B0776NW4FR",
+            "B07X3Q51G7"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H14",
+          "query": "card game",
+          "filters": {},
+          "retrieved": [
+            "B011IHMX1C",
+            "B000G5U4T6",
+            "B000MVDLE4"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H15",
+          "query": "collectible statue",
+          "filters": {},
+          "retrieved": [
+            "B07PL9VK46",
+            "B07FNHGTMQ",
+            "B01HFGBWSK"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H16",
+          "query": "doll for a little girl",
+          "filters": {},
+          "retrieved": [
+            "B07VGNFGM2",
+            "B01N3QP9QY",
+            "B07JNH291X"
+          ],
+          "relevant": [
+            1,
+            1,
+            0
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H17",
+          "query": "toy race track",
+          "filters": {},
+          "retrieved": [
+            "B07TQNPFL5",
+            "B000KLSPTC",
+            "B06Y51B64H"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H18",
+          "query": "wall poster",
+          "filters": {},
+          "retrieved": [
+            "B081SJDZK7",
+            "B07V8NXCXJ",
+            "B07ZGG7SQD"
+          ],
+          "relevant": [
+            1,
+            1,
+            1
+          ],
+          "p_at_3": 1.0,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H19",
+          "query": "learning to read for preschoolers",
+          "filters": {},
+          "retrieved": [
+            "B00GFC3E6Y",
+            "B0033PRGJM",
+            "B015SIDPB4"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        },
+        {
+          "id": "H20",
+          "query": "pretend play doctor for pets",
+          "filters": {},
+          "retrieved": [
+            "B081S541D9",
+            "B005QEHLEI",
+            "B07V4SW1XT"
+          ],
+          "relevant": [
+            1,
+            0,
+            1
+          ],
+          "p_at_3": 0.6666666666666666,
+          "hit_at_3": true,
+          "rr_at_3": 1.0,
+          "constraints_ok": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "rag.search": {
+    "properties": {
+      "query": {
+        "maxLength": 300,
+        "minLength": 1,
+        "title": "Query",
+        "type": "string"
+      },
+      "budget": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Budget"
+      },
+      "inclusive": {
+        "default": false,
+        "title": "Inclusive",
+        "type": "boolean"
+      },
+      "brand": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Brand"
+      },
+      "required": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Required"
+      },
+      "cheapest": {
+        "default": false,
+        "title": "Cheapest",
+        "type": "boolean"
+      },
+      "limit": {
+        "default": 3,
+        "maximum": 5,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      },
+      "piece_min": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Piece Min"
+      },
+      "piece_max": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Piece Max"
+      },
+      "min_price": {
+        "anyOf": [
+          {
+            "minimum": 0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Min Price"
+      },
+      "exclude_brands": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Exclude Brands"
+      },
+      "exclude_terms": {
+        "anyOf": [
+          {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Exclude Terms"
+      },
+      "child_age": {
+        "anyOf": [
+          {
+            "maximum": 18,
+            "minimum": 0,
+            "type": "number"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Child Age"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "title": "rag_searchArguments",
+    "type": "object"
+  },
+  "web.search": {
+    "properties": {
+      "query": {
+        "maxLength": 300,
+        "minLength": 1,
+        "title": "Query",
+        "type": "string"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "title": "web_searchArguments",
+    "type": "object"
+  }
+}
